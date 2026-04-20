@@ -1,0 +1,6 @@
+.venv/
+.env
+logs/
+reportes/
+__pycache__/
+*.pycgit
